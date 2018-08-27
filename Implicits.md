@@ -7,7 +7,7 @@ Implicits are a mechanism whereby the Scala compiler, when faced with a seemingl
         val i: Int = "1"
                      ^
  ```
-But if an implicit method was in scope with the signature: String => Int, a call to that method would be insetrted into the compiler output:
+But if an implicit method was in scope with the signature: `String => Int`, a call to that method would be inserted into the compiler output:
  ```scala
  implicit def asAnInteger(s: String) = s.toInt
  ```
