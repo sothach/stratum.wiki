@@ -1,4 +1,3 @@
-## Anatomy of a Play application
 This application is built on the Play web application framework.  Play provides clear mechanisms for implementing a RESTful
 web tier, on top of a reactive-streams based non-blocking IO layer.
 
