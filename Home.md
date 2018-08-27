@@ -41,6 +41,7 @@ the same object could have alternatively been constructed from query parameters.
   case key if key.trim == expectKey =>
     request.body.validate[TranslationRequest]
 ```
+The knowledge of how to convert the Json object to the domain object has been provided by the `import conversions.Converters._` statement at the top of the class: this wild-card import brings the set of *implicit* converter methods into scope (see [Implicits](Implicits) for more information about how this magic works.  
 
 Once the request is validated, it is handed-off to the service reponsible for managing translations, `TranslationService`,
 which had been injected into the controller when the system was started, by the Guice dependancy injection framework
